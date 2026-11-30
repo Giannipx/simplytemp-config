@@ -1,4 +1,4 @@
 {
-  "api_url": "https://babycare.altervista.org/SimplyTemp/api.php",
-  "monitor_url": "https://babycare.altervista.org/SimplyTemp/monitor.php"
+  "api_url": "https://babycare.altervista.org/BodyTemp24/api.php",
+  "monitor_url": "https://babycare.altervista.org/BodyTemp24/monitor.php"
 }
